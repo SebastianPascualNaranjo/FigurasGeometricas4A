@@ -12,6 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Triangulo4A">
         <activity
+            android:name=".Vistas.Menu"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
             android:name=".Vistas.Circulo"
             android:exported="false" />
         <activity
@@ -23,15 +32,13 @@
             tools:targetApi="24" />
         <activity
             android:name=".Vistas.Rectangulo"
-            android:exported="false" />
+            android:exported="true">
+
+        </activity>
         <activity
             android:name=".Vistas.MainActivity"
             android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
 
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
     </application>
 
