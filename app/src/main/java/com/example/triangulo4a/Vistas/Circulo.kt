@@ -31,6 +31,7 @@ class Circulo : AppCompatActivity(), ContratoCirculo.Vista {
         val txtradio: EditText =findViewById<EditText>(R.id.edtradio)
         val btnArea: Button =findViewById<Button>(R.id.btnArea)
         val btnPerimetro: Button =findViewById<Button>(R.id.btnPerimetro)
+        val btnVolver: Button=findViewById<Button>(R.id.btnVolver)
         txvResultado=findViewById<TextView>(R.id.txvRes)
 
 
@@ -49,6 +50,9 @@ class Circulo : AppCompatActivity(), ContratoCirculo.Vista {
         btnArea.setOnClickListener{
             val r=txtradio.text.toString().toFloat()
             presentador.areaCirculo(r)
+        }
+        btnVolver.setOnClickListener {
+            finish()
         }
     }
 

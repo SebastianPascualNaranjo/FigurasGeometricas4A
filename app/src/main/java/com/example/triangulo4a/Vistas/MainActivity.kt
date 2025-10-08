@@ -37,6 +37,7 @@ class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista {
         val btnArea: Button =findViewById<Button>(R.id.btnArea)
         val btnPerimetro: Button =findViewById<Button>(R.id.btnPerimetro)
         val btnTipo: Button =findViewById<Button>(R.id.btnTipo)
+        val btnVolver: Button=findViewById<Button>(R.id.btnVolver)
         txvResultado=findViewById<TextView>(R.id.txvRes)
 
         //definimos el presentardor
@@ -69,6 +70,9 @@ class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista {
             val l2=txtl2.text.toString().toFloat()
             val l3=txtl3.text.toString().toFloat()
             presentador.area(l1,l2,l3)
+        }
+        btnVolver.setOnClickListener {
+            finish()
         }
     }
 

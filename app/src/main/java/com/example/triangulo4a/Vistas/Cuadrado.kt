@@ -33,6 +33,7 @@ class Cuadrado : AppCompatActivity(), ContratoCuadrado.Vista {
         val txtlado: EditText =findViewById<EditText>(R.id.edtlado)
         val btnArea: Button =findViewById<Button>(R.id.btnArea)
         val btnPerimetro: Button =findViewById<Button>(R.id.btnPerimetro)
+        val btnVolver: Button=findViewById<Button>(R.id.btnVolver)
         txvResultado=findViewById<TextView>(R.id.txvRes)
 
         //definimos el presentardor
@@ -52,6 +53,9 @@ class Cuadrado : AppCompatActivity(), ContratoCuadrado.Vista {
         btnArea.setOnClickListener{
             val lado=txtlado.text.toString().toFloat()
             presentador.areaC(lado)
+        }
+        btnVolver.setOnClickListener {
+            finish()
         }
     }
 
